@@ -1,192 +1,93 @@
+<!-- Animated profile banner -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:312E81,100:2563EB&height=220&section=header&text=Nanda%20Gopal&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20Builder%20%7C%20Problem%20Solver&descAlignY=60&descSize=16" alt="Nanda Gopal profile banner"/>
+</div>
+
+<h3 align="center">Building practical software and exploring the possibilities of AI.</h3>
+
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=Dudaka%20Nanda%20Gopal&textBg=false" />
+  <a href="https://github.com/Nandagopal2498"><img src="https://img.shields.io/badge/GitHub-Nandagopal2498-181717?style=for-the-badge&logo=github" alt="GitHub profile"/></a>
+  <a href="https://www.linkedin.com/in/nanda-gopal-dudaka-631b57322/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
 </p>
 
-<h3 align="center">
-  DSA | Full Stack Development | System Design
-</h3>
+---
 
+## About
 
-## 👋 WHO AM I
+I'm **Nanda Gopal**, a developer interested in full-stack development, AI-powered applications, and problem solving. I enjoy taking an idea from an initial concept to a working software experience, learning new tools along the way.
 
-I'm a Full-Stack Developer passionate about turning ideas into scalable and impactful digital products.
+- Exploring AI integrations and multi-model applications.
+- Building web experiences with modern JavaScript and TypeScript tools.
+- Strengthening programming fundamentals and Data Structures & Algorithms.
+- Learning through hands-on projects and experimentation.
 
-From crafting modern user interfaces to building backend systems and designing databases, I enjoy every stage of the development process. I believe the best developers understand how every piece of an application connects—from the browser to the server and everything in between.
-
-My journey is driven by curiosity, continuous learning, and a commitment to writing clean, maintainable code. Whether it's developing projects, solving DSA challenges, or exploring new technologies, I'm always looking for opportunities to grow and create.
-
-**Tech Stack:** React.js • Node.js • Express.js • MongoDB • MySQL • Git & GitHub
-
-> Code. Learn. Build. Repeat.
-
-
-
-<h2 align="center">【 IDENTITY BLOCK 】</h2>
-
-
-
-
-## 【 IDENTITY BLOCK 】
-
-```javascript
-const nandaGopal = {
-
-  name      : "Nanda Gopal Dudaka",
-  role      : "Full Stack Developer",
-  location  : "India 🇮🇳 (IST, UTC+5:30)",
-
-  contact : {
-    email    : "nandagopaldudaka@gmail.com",
-    linkedin : "nanda-gopal-dudaka-631b57322",
-    github   : "Nandagopal2498"
-  },
-
-  stack : {
-    languages : ["JavaScript", "C++", "Python"],
-    frontend  : ["React.js", "HTML5", "CSS3", "Tailwind CSS"],
-    backend   : ["Node.js", "Express.js"],
-    databases : ["MongoDB", "MySQL"],
-    tools     : ["Git", "GitHub", "VS Code"]
-  },
-
-  currentlyLearning : [
-    "Data Structures & Algorithms",
-    "System Design",
-    "Backend Architecture"
-  ],
-
-  building : [
-    "Portfolio Website",
-    "Full Stack Projects"
-  ],
-
-  interests : [
-    "Full Stack Development",
-    "System Design",
-    "Open Source",
-    "Problem Solving"
-  ],
-
-  openTo : [
-    "Internships",
-    "Collaborations",
-    "Open Source"
-  ],
-
-  motto : "Code. Learn. Build. Repeat. 🚀"
-};
-```
-
-
-<h2 align="center">【 TECH STACK 】</h2>
-
-### ✦ Languages ✦
+## Technologies
 
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript">
-  <img src="https://img.shields.io/badge/C++-111111?style=for-the-badge&logo=cplusplus">
-  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python">
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,react,nextjs,nodejs,html,css,tailwind,mongodb,mysql,prisma,git,github,vscode&perline=8" alt="Technology icons"/>
 </p>
 
-### ✦ Frontend ✦
+## Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Nandagopal2498/SYNORA-AI">SYNORA AI</a></h3>
+      <p>A multi-model AI workspace concept: one prompt, multiple perspectives. The goal is to compare responses from different AI providers in one place.</p>
+      <p><sub>React · TypeScript · Vite · AI integrations</sub></p>
+      <a href="https://github.com/Nandagopal2498/SYNORA-AI">Explore repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Nandagopal2498/MAISON-VAUCHER">MAISON VAUCHER</a></h3>
+      <p>Full-stack luxury watch storefront with product filtering, multi-watch comparison, cart, wishlist, and an Indian commerce experience.</p>
+      <p><sub>Next.js · React · TypeScript · Tailwind CSS · Prisma</sub></p>
+      <a href="https://github.com/Nandagopal2498/MAISON-VAUCHER">Explore repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Nandagopal2498/Itrika">Itrika</a></h3>
+      <p>Editorial storefront for an artisanal Indian botanical perfumery, featuring an English/Hindi interface and a client-side shopping bag.</p>
+      <p><sub>Next.js · TypeScript · Tailwind CSS</sub></p>
+      <a href="https://github.com/Nandagopal2498/Itrika">Explore repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Nandagopal2498/PortFolio">Portfolio Website</a></h3>
+      <p>Personal web project. See the repository for its current source and implementation.</p>
+      <a href="https://github.com/Nandagopal2498/PortFolio">Explore repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Nandagopal2498/Smart-Campus">Smart Campus</a></h3>
+      <p>Campus-related software project. Visit the repository to explore its source code and current progress.</p>
+      <a href="https://github.com/Nandagopal2498/Smart-Campus">Explore repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Nandagopal2498/Voyago">Voyago</a></h3>
+      <p>Application project. Visit the repository for its implementation and development details.</p>
+      <a href="https://github.com/Nandagopal2498/Voyago">Explore repository →</a>
+    </td>
+  </tr>
+</table>
+
+## GitHub activity
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React.js-111111?style=for-the-badge&logo=react">
-  <img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5">
-  <img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3">
-  <img src="https://img.shields.io/badge/TailwindCSS-111111?style=for-the-badge&logo=tailwindcss">
-</p>
-
-### ✦ Backend & Runtime ✦
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=node.js">
-  <img src="https://img.shields.io/badge/Express.js-111111?style=for-the-badge&logo=express">
-</p>
-
-### ✦ Databases ✦
-
-<p align="center">
-  <img src="https://img.shields.io/badge/MongoDB-111111?style=for-the-badge&logo=mongodb">
-  <img src="https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql">
-</p>
-
-### ✦ Tools & Environment ✦
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git">
-  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github">
-  <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux">
-  <img src="https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visualstudiocode">
-</p>
-
-
-
-<h2 align="center">【 PHILOSOPHY 】</h2>
-
-<p align="center">
-  <i>
-  "The best engineers aren't those who know the most — they're the ones who stay curious the longest.
-  Understand deeply, build intentionally, and ship consistently.
-  Your code is a reflection of how you think. Make it worth reading."
-  </i>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Nandagopal2498&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandagopal2498&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FULL_STACK_BY_CHOICE-2D0A53?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/BUILD_IT_RIGHT-2D0A53?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ALWAYS_SHIPPING-2D0A53?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/STAY_CURIOUS-2D0A53?style=for-the-badge" />
+  <img width="95%" src="https://streak-stats.demolab.com?user=Nandagopal2498&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 </p>
 
+## Connect
 
+- GitHub: [@Nandagopal2498](https://github.com/Nandagopal2498)
+- LinkedIn: [Nanda Gopal](https://www.linkedin.com/in/nanda-gopal-dudaka-631b57322/)
 
-<h2 align="center">【 LET'S CONNECT 】</h2>
-
-<p align="center">
-I'm always open to <b>collaborating on interesting projects</b>, connecting with fellow developers, and exploring new opportunities.
-</p>
-
-<p align="center">
-<b>Reach out — I respond fast. 👇</b>
-</p>
-
-<p align="center">
-
-<a href="https://github.com/Nandagopal2498" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-2D0A53?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/nanda-gopal-dudaka-631b57322/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-2D0A53?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:nandagopaldudaka@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-2D0A53?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://wa.me/919390349899" target="_blank">
-  <img src="https://img.shields.io/badge/WhatsApp-2D0A53?style=for-the-badge&logo=whatsapp&logoColor=white" />
-</a>
-
-</p>
-
-<p align="center">
-<i>
-Open to full-stack roles • internships • open-source • collaborations
-</i>
-</p>
-
-
-<p align="center">
-⚡ <b>NANDAGOPAL2498</b> • Full Stack Developer • India 🇮🇳 • 2025
-</p>
-
-<p align="center">
-<i>Designed with purpose • Built in public • Always improving</i>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=gradient"/>
-</p>
-<hr>
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:312E81,100:0B1020&height=110&section=footer" alt="Footer banner"/>
+  <b>Thanks for stopping by!</b>
+</div>
